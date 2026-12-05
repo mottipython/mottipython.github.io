@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>mottipython: apps and screensavers</title>
+  <meta name="description" content="Small, cheeky, privacy-friendly open-source apps, plus screensavers for Anathem and Marx Brothers fans. Linux, Windows and macOS.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#15111f">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://mottipython.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="mottipython">
+  <meta property="og:title" content="mottipython: apps and screensavers">
+  <meta property="og:description" content="Small, cheeky, privacy-friendly open-source apps, plus screensavers for Anathem and Marx Brothers fans.">
+  <meta property="og:url" content="https://mottipython.github.io/">
+  <meta property="og:image" content="https://mottipython.github.io/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Six screensaver stills: a tiling, cartoon Marx Brothers, a weed war, a mirror gag, a great clock and a paper doll">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the projects</a>
+  <header class="hero">
+    <img class="logo" src="favicon.svg" alt="" width="96" height="96">
+    <h1>mottipython</h1>
+    <!-- TODO owner: short bio -->
+    <p class="bio">Builds small, cheeky, privacy-friendly tools and screensavers. Open source.</p>
+    <p class="hero-links"><a class="btn" href="https://github.com/mottipython">Everything on GitHub</a></p>
+  </header>
+
+  <nav class="filters" aria-label="Filter projects">
+    <button type="button" data-filter="all" aria-pressed="true">All</button>
+    <button type="button" data-filter="apps" aria-pressed="false">Apps</button>
+    <button type="button" data-filter="anathem" aria-pressed="false">Anathem</button>
+    <button type="button" data-filter="marx" aria-pressed="false">Marx</button>
+    <button type="button" data-filter="linux" aria-pressed="false">Linux</button>
+    <button type="button" data-filter="windows" aria-pressed="false">Windows</button>
+    <button type="button" data-filter="macos" aria-pressed="false">macOS</button>
+  </nav>
+  <p class="sr-only" role="status" id="count"></p>
+
+  <main id="main">
+    <section class="group" id="apps" aria-labelledby="apps-h">
+      <h2 id="apps-h">Featured apps</h2>
+      <p class="lede">Tools that get your own stuff back out, or check that things work.</p>
+      <div class="grid">
+      <article class="card app" data-tags="apps linux windows macos" data-repo="bookworm-breakout">
+        <img src="img/bookworm-breakout.webp" alt="The Bookworm Breakout library view" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>Bookworm Breakout</h3>
+          <p>Download your own Audible books and convert them to M4B. Browse the whole shelf, break books out, listen in the built-in player.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v0.9.0</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/bookworm-breakout">Code</a> <a href="https://github.com/mottipython/bookworm-breakout/releases/latest">Download</a> <a href="https://mottipython.github.io/bookworm-breakout/">Project page</a></p>
+        </div>
+      </article>
+      <article class="card app" data-tags="apps linux windows macos" data-repo="mx-detective">
+        <img src="img/mx-detective.webp" alt="The MX Detective window" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>MX Detective</h3>
+          <p>Checks a domain&#x27;s mail setup from the outside: every MX server, SMTP handshake, SPF, DKIM, DMARC, MTA-STS and more. Desktop window and script-friendly CLI.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.2.0</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/mx-detective">Code</a> <a href="https://github.com/mottipython/mx-detective/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card app" data-tags="apps linux windows macos" data-repo="podbean-to-opml">
+        <img src="img/podbean-to-opml.webp" alt="Podcast Rescue resolving a list of shows" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>Podbean to OPML</h3>
+          <p>Rescue your podcast subscriptions from Podbean, Spotify, Apple Podcasts or YouTube Music into a standard OPML file. Desktop app plus a browser extension.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v0.5.0</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/podbean-to-opml">Code</a> <a href="https://github.com/mottipython/podbean-to-opml/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card app" data-tags="apps linux" data-repo="kindle-sender">
+        <img src="img/kindle-sender.webp" alt="The Kindle Sender icon" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>Kindle Sender</h3>
+          <p>Takes any ebook, repairs the things that break on a Kindle, tidies its metadata and cover, and emails it to your Send-to-Kindle address.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li></ul>
+          <p class="meta"><span class="tag">v1.1.1</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/kindle-sender">Code</a> <a href="https://github.com/mottipython/kindle-sender/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card app" data-tags="apps linux windows" data-repo="ferro-ssh">
+        <img src="img/ferro-ssh.webp" alt="Ferro SSH asking to verify an unknown host fingerprint" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>Ferro SSH</h3>
+          <p>Lightweight Rust SSH and SFTP client with host fingerprint verification, port tunnels and a command toolbox.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li></ul>
+          <p class="meta"><span class="tag">v0.1.0</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/ferro-ssh">Code</a> <a href="https://github.com/mottipython/ferro-ssh/releases/latest">Download</a></p>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section class="group anathem" id="anathem" aria-labelledby="anathem-h">
+      <h2 id="anathem-h">Anathem screensavers</h2>
+      <p class="lede">Fourteen tributes to Neal Stephenson's novel <cite>Anathem</cite>: calcas, clocks, a ship and a theorem in chalk. Every one runs on Linux, Windows and macOS. <a href="https://github.com/mottipython/anathem-screensavers">The index of all of them</a>.</p>
+      <div class="grid">
+      <article class="card chalk" data-tags="anathem linux windows macos" data-repo="teglon">
+        <img src="img/teglon.webp" alt="A Decagon half paved, the pattern growing outward from the first vertex" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>Teglon</h3>
+          <p>Screensaver and solver for the Teglon, the tiling problem of the novel.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.2.0</span> <span class="stars" data-stars>&#9733; 2</span></p>
+          <p class="links"><a href="https://github.com/mottipython/teglon">Code</a> <a href="https://github.com/mottipython/teglon/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card chalk" data-tags="anathem linux windows macos" data-repo="lazy-peregrin">
+        <img src="img/lazy-peregrin.webp" alt="The fraa on his way round the maths" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>The Lazy Peregrin</h3>
+          <p>The Lazy Peregrin problem: a travelling fraa looking for the shortest way round.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.0.1</span> <span class="stars" data-stars>&#9733; 1</span></p>
+          <p class="links"><a href="https://github.com/mottipython/lazy-peregrin">Code</a> <a href="https://github.com/mottipython/lazy-peregrin/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card chalk" data-tags="anathem linux windows macos" data-repo="cutting-the-cake">
+        <img src="img/cutting-the-cake.webp" alt="Dath has cut sixteen servings where he expected eight" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>Cutting the Cake</h3>
+          <p>Calca 1: Erasmas has a boy called Dath cut a cake.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.0.0</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/cutting-the-cake">Code</a> <a href="https://github.com/mottipython/cutting-the-cake/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card chalk" data-tags="anathem linux windows macos" data-repo="hemn-space">
+        <img src="img/hemn-space.webp" alt="The bottle&#x27;s journey as a line through a space of three directions" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>Hemn Space</h3>
+          <p>Calca 2: Hemn (Configuration) Space.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.0.0</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/hemn-space">Code</a> <a href="https://github.com/mottipython/hemn-space/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card chalk" data-tags="anathem linux windows macos" data-repo="edhar-clock">
+        <img src="img/edhar-clock.webp" alt="The chancel in the afternoon" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>The Clock of Saunt Edhar</h3>
+          <p>The great clock in the Mynster of Saunt Edhar, showing the real time and date.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.0.2</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/edhar-clock">Code</a> <a href="https://github.com/mottipython/edhar-clock/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card chalk" data-tags="anathem linux windows macos" data-repo="weed-war">
+        <img src="img/weed-war.webp" alt="Starblossom closing round Oxas&#x27;s legions" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>The Weed War</h3>
+          <p>Fraa Lio&#x27;s weed war, fought over a patch of meadow.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.0.1</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/weed-war">Code</a> <a href="https://github.com/mottipython/weed-war/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card chalk" data-tags="anathem linux windows macos" data-repo="daban-urnud">
+        <img src="img/daban-urnud.webp" alt="A propulsion charge bursting against the pusher plate" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>The Daban Urnud</h3>
+          <p>The Geometers&#x27; ship.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.0.11</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/daban-urnud">Code</a> <a href="https://github.com/mottipython/daban-urnud/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card chalk" data-tags="anathem linux windows macos" data-repo="adrakhonic">
+        <img src="img/adrakhonic.webp" alt="The triangle and its three squares" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>The Adrakhonic Theorem</h3>
+          <p>The theorem proved four ways in chalk.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.0.0</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/adrakhonic">Code</a> <a href="https://github.com/mottipython/adrakhonic/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card chalk" data-tags="anathem linux windows macos" data-repo="analemma">
+        <img src="img/analemma.webp" alt="Noon: the light on the analemma" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>The Analemma</h3>
+          <p>The analemma in the Temple of Orithena, set by the real date and time.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.0.1</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/analemma">Code</a> <a href="https://github.com/mottipython/analemma/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card chalk" data-tags="anathem linux windows macos" data-repo="bolt-chord-sphere">
+        <img src="img/bolt-chord-sphere.webp" alt="The sphere as a seat" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>Bolt, Chord and Sphere</h3>
+          <p>The three things an avout owns.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.0.1</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/bolt-chord-sphere">Code</a> <a href="https://github.com/mottipython/bolt-chord-sphere/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card chalk" data-tags="anathem linux windows macos" data-repo="wick">
+        <img src="img/wick.webp" alt="The Wick, with the Daban Urnud&#x27;s road picked out" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>The Wick</h3>
+          <p>The Wick, from Calca 3.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.0.2</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/wick">Code</a> <a href="https://github.com/mottipython/wick/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card chalk" data-tags="anathem linux windows macos" data-repo="page-trees">
+        <img src="img/page-trees.webp" alt="Autumn: the leaves strung on lines to dry" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>The Page Trees</h3>
+          <p>A quiet grove through the year, and the leaves that become pages.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.1.0</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/page-trees">Code</a> <a href="https://github.com/mottipython/page-trees/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card chalk" data-tags="anathem linux windows macos" data-repo="fraa-in-orbit">
+        <img src="img/fraa-in-orbit.webp" alt="One turn later they meet" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>A Fraa in Orbit</h3>
+          <p>To catch up, slow down: a fraa chases his sphere round Arbre.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.0.0</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/fraa-in-orbit">Code</a> <a href="https://github.com/mottipython/fraa-in-orbit/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card chalk" data-tags="anathem linux windows macos" data-repo="fly-bat-worm">
+        <img src="img/fly-bat-worm.webp" alt="The fly, the bat and the worm at once" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>Fly, Bat, Worm</h3>
+          <p>One thing as sight, hearing and touch each have it.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.0.0</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/fly-bat-worm">Code</a> <a href="https://github.com/mottipython/fly-bat-worm/releases/latest">Download</a></p>
+        </div>
+      </article>
+      </div>
+      <p class="fine">Unofficial fan projects. <cite>Anathem</cite> and everything in it are Neal Stephenson's.</p>
+    </section>
+
+    <section class="group marx" id="marx" aria-labelledby="marx-h">
+      <h2 id="marx-h">Marx Brothers screensavers</h2>
+      <p class="lede">Six cartoon homages to the Marx Brothers, for Linux, Windows and macOS. <a href="https://github.com/mottipython/marx-screensavers">The index</a>, with <a href="https://github.com/mottipython/marx-screensavers/releases/latest">one installer for all of them</a> on Windows and macOS.</p>
+      <div class="grid">
+      <article class="card vaude" data-tags="marx linux windows macos" data-repo="mirror-scene">
+        <img src="img/mirror-scene.webp" alt="Two Grouchos nose to nose at the empty mirror frame" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>The Mirror Scene</h3>
+          <p>The broken-mirror gag from Duck Soup (1933) as a cartoon.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.0.0</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/mirror-scene">Code</a> <a href="https://github.com/mottipython/mirror-scene/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card vaude" data-tags="marx linux windows macos" data-repo="captain-spaulding">
+        <img src="img/captain-spaulding.webp" alt="Captain Spaulding&#x27;s paper doll mid-swivel on stage" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>Hooray for Captain Spaulding</h3>
+          <p>Captain Spaulding as a jointed paper doll, dancing to the song from Animal Crackers (1930).</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.1.0</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/captain-spaulding">Code</a> <a href="https://github.com/mottipython/captain-spaulding/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card vaude" data-tags="marx linux windows macos" data-repo="duck-soup">
+        <img src="img/duck-soup.webp" alt="Harpo honking at the lemonade stand" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>Duck Soup</h3>
+          <p>The film&#x27;s sight gags in cartoon, in the order of the film.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.1.0</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/duck-soup">Code</a> <a href="https://github.com/mottipython/duck-soup/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card vaude" data-tags="marx linux windows macos" data-repo="groucho-clock">
+        <img src="img/groucho-clock.webp" alt="Groucho&#x27;s eyes as clock faces showing seven fifty-two" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>The Groucho Clock</h3>
+          <p>Groucho tells the time with his eyes.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.1.1</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/groucho-clock">Code</a> <a href="https://github.com/mottipython/groucho-clock/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card vaude" data-tags="marx linux windows macos" data-repo="groucho-time">
+        <img src="img/groucho-time.webp" alt="Cut-out Groucho as Father Time at ten past ten" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>Groucho Time</h3>
+          <p>A Monty Python style cut-out clock: Groucho as Father Time.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.1.2</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/groucho-time">Code</a> <a href="https://github.com/mottipython/groucho-time/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card vaude" data-tags="marx linux windows macos" data-repo="harpos-coat">
+        <img src="img/harpos-coat.webp" alt="Harpo pulling a candle burning at both ends from his coat" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>Harpo&#x27;s Coat</h3>
+          <p>Harpo pulls one thing after another out of his coat.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+          <p class="meta"><span class="tag">v1.0.1</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/harpos-coat">Code</a> <a href="https://github.com/mottipython/harpos-coat/releases/latest">Download</a></p>
+        </div>
+      </article>
+      </div>
+      <p class="fine">Unofficial homages, not connected with the Marx Brothers' estate or the studios.</p>
+    </section>
+
+    <section class="group" id="plumbing" aria-labelledby="plumbing-h">
+      <h2 id="plumbing-h">Desktop plumbing</h2>
+      <p class="lede">Small fixes for the Linux desktop.</p>
+      <div class="grid">
+      <article class="card app" data-tags="apps linux" data-repo="screensaver-service">
+        <img src="img/screensaver-service.webp" alt="The classic screensaver settings window" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>screensaver-service</h3>
+          <p>Screensavers for Wayland desktops: an idle service, a classic chooser, and a page in KDE System Settings. Runs the screensavers above, and classic X11 ones in the xscreensaver tradition.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li></ul>
+          <p class="meta"><span class="tag">v0.2.1</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/screensaver-service">Code</a> <a href="https://github.com/mottipython/screensaver-service/releases/latest">Download</a></p>
+        </div>
+      </article>
+      <article class="card app" data-tags="apps linux" data-repo="cam-controls">
+        <img src="img/cam-controls.webp" alt="The Camera Quick Controls icon" width="640" height="400" loading="lazy" decoding="async">
+        <div class="body">
+          <h3>Camera Quick Controls</h3>
+          <p>Webcam tuning sliders and a one-click PipeWire fix for garbled, green or washed-out USB webcams on Linux.</p>
+          <ul class="plats" aria-label="Platforms"><li>Linux</li></ul>
+          <p class="meta"><span class="tag">v2.0.0</span> <span class="stars" data-stars hidden>&#9733; 0</span></p>
+          <p class="links"><a href="https://github.com/mottipython/cam-controls">Code</a> <a href="https://github.com/mottipython/cam-controls/releases/latest">Download</a></p>
+        </div>
+      </article>
+      </div>
+    </section>
+    <p class="empty" id="empty" hidden>Nothing matches that filter.</p>
+  </main>
+
+  <footer>
+    <p>No cookies, no trackers, no fonts from elsewhere. Code on <a href="https://github.com/mottipython">GitHub</a>.</p>
+  </footer>
+</body>
+</html>
