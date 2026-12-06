@@ -28,18 +28,16 @@
 <body>
   <a class="skip" href="#main">Skip to the shelves</a>
   <header class="hero">
-    <div class="sign">
-      <img class="logo" src="favicon.svg" alt="" width="72" height="72">
-      <div>
-        <p class="sign-kicker">Est. on GitHub &middot; open all hours</p>
-        <h1>mottipython</h1>
-        <p class="sign-sub">Software &amp; screensavers</p>
-      </div>
+    <h1 class="sr-only">mottipython software</h1>
+    <div class="shopfront">
+      <img src="img/art/shopfront.webp" alt="A little software shop at night. A neon sign over the awning reads MOTTIPYTHON SOFTWARE; through the lit window are shelves of boxes, a cat asleep on the counter by the till and an old computer with a swirly screensaver. The door sign says Open." width="1600" height="679" fetchpriority="high" decoding="async">
+      <p class="price-tag" aria-hidden="true">Every box <b>$0</b></p>
     </div>
-    <!-- TODO owner: short bio -->
-    <p class="bio">Builds small, cheeky, privacy-friendly tools and screensavers. Open source.</p>
-    <p class="hero-links"><a class="btn" href="https://github.com/mottipython">Everything on GitHub</a></p>
-    <p class="price-tag" aria-hidden="true">Every box <b>$0</b></p>
+    <div class="board">
+      <!-- TODO owner: short bio -->
+      <p class="bio">Builds small, cheeky, privacy-friendly tools and screensavers. Open source.</p>
+      <p class="hero-links"><a class="btn" href="https://github.com/mottipython">Everything on GitHub</a></p>
+    </div>
   </header>
 
   <nav class="filters" aria-label="Filter projects">
@@ -54,20 +52,26 @@
   <p class="sr-only" role="status" id="count"></p>
 
   <main id="main">
-    <p class="how" id="how">Hover or tab onto a box to turn it over and read the back. On a touch screen, tap it.</p>
+    <div class="counter">
+      <img class="keeper" src="img/art/shopkeeper.webp" alt="The shop assistant, a grinning orange book in headphones and a teal apron, winks and points from behind an old cash register" width="700" height="682" decoding="async">
+      <p class="how" id="how"><span class="how-turn">Hover or tab onto a box to turn it over and read the back. On a touch screen, tap it.</span><span class="how-flat">Every box lies open here: the cover on the left, the back on the right. Have a browse.</span></p>
+    </div>
 
     <section class="group apps" id="apps" aria-labelledby="apps-h">
       <div class="aisle">
-        <p class="aisle-no" aria-hidden="true">Aisle 1</p>
+        <div class="hanger" aria-hidden="true">
+          <img src="img/art/sign-apps.webp" alt="" width="600" height="432" decoding="async">
+          <p class="aisle-no">Aisle 1</p>
+        </div>
         <h2 id="apps-h">Apps</h2>
         <p class="lede">Tools that get your own stuff back out, or check that things work.</p>
       </div>
       <div class="shelf">
-        <article class="card box" data-tags="apps linux windows macos" data-repo="bookworm-breakout">
+        <article class="card box art" data-tags="apps linux windows macos" data-repo="bookworm-breakout">
           <div class="box-in">
             <div class="box-front">
-              <h3>Bookworm Breakout</h3>
-              <img src="img/bookworm-breakout.webp" alt="The Bookworm Breakout library view" width="640" height="400" loading="lazy" decoding="async">
+              <h3 class="sr-only">Bookworm Breakout</h3>
+              <img src="img/art/cover-bookworm-breakout.webp" alt="The Bookworm Breakout 1.0 poster: the orange book in headphones leaps out of a broken birdcage towards a glowing bookcase, past a laptop and a computer tower. You bought ’em. Let ’em out." width="480" height="596" loading="lazy" decoding="async">
               <p class="box-plats" aria-hidden="true">Linux / Win / Mac</p>
               <p class="box-ver" aria-hidden="true">v1.0.0</p>
             </div>
@@ -80,11 +84,11 @@
             </div>
           </div>
         </article>
-        <article class="card box" data-tags="apps linux" data-repo="bookworm-arr">
+        <article class="card box art" data-tags="apps linux" data-repo="bookworm-arr">
           <div class="box-in">
             <div class="box-front">
               <h3>Bookworm, the web app</h3>
-              <img src="img/bookworm-arr.webp" alt="The Bookworm web app asking who goes there, under the bookworm breaking out of its cage" width="640" height="400" loading="lazy" decoding="async">
+              <img src="img/art/cover-bookworm-arr.webp" alt="The orange book in headphones spins records at a DJ deck built from a home server, with music swirling round it" width="480" height="640" loading="lazy" decoding="async">
               <p class="box-plats" aria-hidden="true">Docker: amd64 / arm64</p>
               <p class="box-ver" aria-hidden="true">v1.0.0</p>
             </div>
@@ -97,11 +101,11 @@
             </div>
           </div>
         </article>
-        <article class="card box" data-tags="apps linux windows macos" data-repo="mx-detective">
+        <article class="card box art" data-tags="apps linux windows macos" data-repo="mx-detective">
           <div class="box-in">
             <div class="box-front">
               <h3>MX Detective</h3>
-              <img src="img/mx-detective.webp" alt="The MX Detective window" width="640" height="400" loading="lazy" decoding="async">
+              <img src="img/art/cover-mx-detective.webp" alt="A trench-coated detective with a magnifying glass inspects a glowing envelope in front of a line-up of nervous mail servers" width="480" height="640" loading="lazy" decoding="async">
               <p class="box-plats" aria-hidden="true">Linux / Win / Mac</p>
               <p class="box-ver" aria-hidden="true">v1.2.0</p>
             </div>
@@ -114,11 +118,11 @@
             </div>
           </div>
         </article>
-        <article class="card box" data-tags="apps linux windows macos" data-repo="podbean-to-opml">
+        <article class="card box art" data-tags="apps linux windows macos" data-repo="podbean-to-opml">
           <div class="box-in">
             <div class="box-front">
               <h3>Podbean to OPML</h3>
-              <img src="img/podbean-to-opml.webp" alt="Podcast Rescue resolving a list of shows" width="640" height="400" loading="lazy" decoding="async">
+              <img src="img/art/cover-podbean-to-opml.webp" alt="A wide-eyed microphone pries open a padded vault door and podcasts tumble out: cassettes, discs and chattering speech bubbles" width="480" height="640" loading="lazy" decoding="async">
               <p class="box-plats" aria-hidden="true">Linux / Win / Mac</p>
               <p class="box-ver" aria-hidden="true">v0.5.0</p>
             </div>
@@ -131,11 +135,11 @@
             </div>
           </div>
         </article>
-        <article class="card box" data-tags="apps linux" data-repo="kindle-sender">
+        <article class="card box art" data-tags="apps linux" data-repo="kindle-sender">
           <div class="box-in">
             <div class="box-front">
               <h3>Kindle Sender</h3>
-              <img src="img/kindle-sender.webp" alt="The Kindle Sender icon" width="640" height="400" loading="lazy" decoding="async">
+              <img src="img/art/cover-kindle-sender.webp" alt="A paper plane folded from a book page sails over the clouds towards a mailbox on a cloud" width="480" height="640" loading="lazy" decoding="async">
               <p class="box-plats" aria-hidden="true">Linux</p>
               <p class="box-ver" aria-hidden="true">v1.1.1</p>
             </div>
@@ -148,11 +152,11 @@
             </div>
           </div>
         </article>
-        <article class="card box" data-tags="apps linux windows" data-repo="ferro-ssh">
+        <article class="card box art" data-tags="apps linux windows" data-repo="ferro-ssh">
           <div class="box-in">
             <div class="box-front">
               <h3>Ferro SSH</h3>
-              <img src="img/ferro-ssh.webp" alt="Ferro SSH asking to verify an unknown host fingerprint" width="640" height="400" loading="lazy" decoding="async">
+              <img src="img/art/cover-ferro-ssh.webp" alt="A knight in rusty armour reads a long scroll through a magnifying glass at a glowing gateway between two old computers" width="480" height="640" loading="lazy" decoding="async">
               <p class="box-plats" aria-hidden="true">Linux / Win</p>
               <p class="box-ver" aria-hidden="true">v0.1.0</p>
             </div>
@@ -170,7 +174,10 @@
 
     <section class="group anathem" id="anathem" aria-labelledby="anathem-h">
       <div class="aisle">
-        <p class="aisle-no" aria-hidden="true">Aisle 2</p>
+        <div class="hanger" aria-hidden="true">
+          <img src="img/art/sign-anathem.webp" alt="" width="700" height="266" loading="lazy" decoding="async">
+          <p class="aisle-no">Aisle 2</p>
+        </div>
         <h2 id="anathem-h">Anathem screensavers</h2>
         <p class="lede">Fourteen tributes to Neal Stephenson's novel <cite>Anathem</cite>: calcas, clocks, a ship and a theorem in chalk. Every one runs on Linux, Windows and macOS. <a href="https://github.com/mottipython/anathem-screensavers">The index of all of them</a>.</p>
       </div>
@@ -419,7 +426,10 @@
 
     <section class="group marx" id="marx" aria-labelledby="marx-h">
       <div class="aisle">
-        <p class="aisle-no" aria-hidden="true">Aisle 3</p>
+        <div class="hanger" aria-hidden="true">
+          <img src="img/art/sign-marx.webp" alt="" width="600" height="604" loading="lazy" decoding="async">
+          <p class="aisle-no">Aisle 3</p>
+        </div>
         <h2 id="marx-h">Marx Brothers screensavers</h2>
         <p class="lede">Six cartoon homages to the Marx Brothers, for Linux, Windows and macOS. <a href="https://github.com/mottipython/marx-screensavers">The index</a>, with <a href="https://github.com/mottipython/marx-screensavers/releases/latest">one installer for all of them</a> on Windows and macOS.</p>
       </div>
@@ -532,7 +542,10 @@
 
     <section class="group plumbing" id="plumbing" aria-labelledby="plumbing-h">
       <div class="aisle">
-        <p class="aisle-no" aria-hidden="true">Aisle 4</p>
+        <div class="hanger" aria-hidden="true">
+          <img src="img/art/sign-plumbing.webp" alt="" width="700" height="263" loading="lazy" decoding="async">
+          <p class="aisle-no">Aisle 4</p>
+        </div>
         <h2 id="plumbing-h">Desktop plumbing</h2>
         <p class="lede">Small fixes for the Linux desktop.</p>
       </div>
@@ -554,11 +567,11 @@
             </div>
           </div>
         </article>
-        <article class="card box" data-tags="apps linux" data-repo="cam-controls">
+        <article class="card box art" data-tags="apps linux" data-repo="cam-controls">
           <div class="box-in">
             <div class="box-front">
               <h3>Camera Quick Controls</h3>
-              <img src="img/cam-controls.webp" alt="The Camera Quick Controls icon" width="640" height="400" loading="lazy" decoding="async">
+              <img src="img/art/cover-cam-controls.webp" alt="A webcam in a beret sits in a director’s chair on a film set, surrounded by spotlights and a clapperboard" width="480" height="640" loading="lazy" decoding="async">
               <p class="box-plats" aria-hidden="true">Linux</p>
               <p class="box-ver" aria-hidden="true">v2.0.0</p>
             </div>
