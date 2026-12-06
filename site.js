@@ -1,5 +1,7 @@
 "use strict";
 
+document.documentElement.classList.add("js");
+
 const buttons = document.querySelectorAll(".filters button");
 const cards = document.querySelectorAll(".card");
 const groups = document.querySelectorAll(".group");
@@ -20,6 +22,13 @@ function applyFilter(filter) {
 }
 
 for (const b of buttons) b.addEventListener("click", () => applyFilter(b.dataset.filter));
+
+// A tap turns a box over on screens without hover; links still work as links.
+for (const card of cards) {
+  card.addEventListener("click", (e) => {
+    if (!e.target.closest("a")) card.classList.toggle("flipped");
+  });
+}
 
 // Refresh star counts from GitHub; the numbers in the page are the fallback.
 fetch("https://api.github.com/users/mottipython/repos?per_page=100", {
