@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex">
   <title>Not here | mottipython</title>
@@ -13,10 +13,17 @@
 </head>
 <body>
   <main class="lost">
-    <img class="logo" src="/favicon.svg" alt="" width="96" height="96">
-    <h1>404</h1>
-    <p class="bio">This page left by the side door. Either it's moved or it never was.</p>
-    <p><a class="btn" href="/">Back to the projects</a></p>
+    <div class="sign">
+      <img class="logo" src="/favicon.svg" alt="" width="72" height="72">
+      <div>
+        <p class="sign-kicker">Aisle 404</p>
+        <h1>404</h1>
+        <p class="sign-sub">Out of stock</p>
+      </div>
+    </div>
+    <p class="stamp" aria-hidden="true">Sold out</p>
+    <p class="bio">This page left by the side door. Either it's moved or it never was on the shelf.</p>
+    <p><a class="btn" href="/">Back to the shelves</a></p>
   </main>
 </body>
 </html>
