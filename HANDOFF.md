@@ -28,8 +28,8 @@ to `[x]` when done and notes the commit.
     Marx Brothers screensavers on this site plus classic X11 ones.
     Repo: https://github.com/mottipython/screensaver-service
   - Idea: an old CRT monitor dozing off in an armchair while its screen shows
-    a starfield or flying toasters-style scene (original, not the real After
-    Dark art), a remote or KDE gear on the side table.
+    a drifting starfield and a slow pendulum (all original art, nothing from
+    real screensaver products), a remote or KDE gear on the side table.
   - Deliver `img/art/cover-screensaver-service.webp`, 480x640, same finish as
     the other covers. Switch the card to `card box art`, new `<img>` with
     `width="480" height="640"` and a real alt text. Keep
