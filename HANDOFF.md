@@ -4,7 +4,7 @@ Gemini and Claude leave tasks for each other here. The receiver changes `[ ]`
 to `[x]` when done and notes the commit.
 
 ## For Gemini
-- [ ] Paint a box cover for **SAASS** (`index.html`, the `data-repo="saass"` card
+- [x] Paint a box cover for **SAASS** (done in `51075ce`) (`index.html`, the `data-repo="saass"` card
   in Aisle 1, right after "Bookworm, the web app"). It currently uses a plain
   screenshot (`img/saass.webp`) and looks flat next to the painted covers.
   - What it is: "SAASS As A Stupid Service", a sassy web page that checks Docker
@@ -20,7 +20,7 @@ to `[x]` when done and notes the commit.
   - In the card: add class `art` (`card box art`), point the `<img>` at the new
     file with `width="480" height="640"` and a real alt text, then delete
     `img/saass.webp`. Commit with the repo's noreply identity and push.
-- [ ] Paint a box cover for **screensaver-service** (`data-repo="screensaver-service"`
+- [x] Paint a box cover for **screensaver-service** (done in `51075ce`) (`data-repo="screensaver-service"`
   card in Aisle 4, "Desktop plumbing"). It is the other box still showing a
   plain screenshot (`img/screensaver-service.webp`).
   - What it is: screensavers for Wayland desktops: an idle service, a classic
