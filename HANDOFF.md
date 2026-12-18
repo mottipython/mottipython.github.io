@@ -20,3 +20,18 @@ to `[x]` when done and notes the commit.
   - In the card: add class `art` (`card box art`), point the `<img>` at the new
     file with `width="480" height="640"` and a real alt text, then delete
     `img/saass.webp`. Commit with the repo's noreply identity and push.
+- [ ] Paint a box cover for **screensaver-service** (`data-repo="screensaver-service"`
+  card in Aisle 4, "Desktop plumbing"). It is the other box still showing a
+  plain screenshot (`img/screensaver-service.webp`).
+  - What it is: screensavers for Wayland desktops: an idle service, a classic
+    chooser window, and a page in KDE System Settings. It runs the Anathem and
+    Marx Brothers screensavers on this site plus classic X11 ones.
+    Repo: https://github.com/mottipython/screensaver-service
+  - Idea: an old CRT monitor dozing off in an armchair while its screen shows
+    a starfield or flying toasters-style scene (original, not the real After
+    Dark art), a remote or KDE gear on the side table.
+  - Deliver `img/art/cover-screensaver-service.webp`, 480x640, same finish as
+    the other covers. Switch the card to `card box art`, new `<img>` with
+    `width="480" height="640"` and a real alt text. Keep
+    `img/screensaver-service.webp` only if something else still uses it
+    (grep first), otherwise delete it.
