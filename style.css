@@ -70,7 +70,7 @@ a:hover { color: var(--lemon); }
   transform: rotate(0.8deg);
 }
 .board .bio { margin: 0 0 0.9rem; color: #ecebdf; font: 600 1.15rem/1.45 var(--chalk); }
-.board .hero-links { margin: 0; }
+.board .hero-links { margin: 0; display: flex; flex-wrap: wrap; gap: 0.7rem; justify-content: center; }
 .sign {
   display: inline-flex; align-items: center; gap: 1.1rem; text-align: left;
   padding: 1rem 1.6rem 1.1rem 1.2rem; background: var(--plum);
@@ -99,6 +99,8 @@ h1 { font: 900 clamp(2.4rem, 9vw, 4.4rem)/0.9 var(--chunky); margin: 0.15rem 0; 
   box-shadow: 0 0 0 2px var(--black);
 }
 .btn:hover { color: var(--black); background: #5fe3d6; }
+.btn.kofi { background: var(--orange); border-color: #ffd6ad #a8580e #a8580e #ffd6ad; }
+.btn.kofi:hover { background: #ffb870; }
 .btn:active, .filters button:active { border-color: #128377 #b5fff7 #b5fff7 #128377; transform: translate(1px, 1px); }
 
 .filters {
